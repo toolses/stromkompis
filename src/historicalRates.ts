@@ -282,8 +282,8 @@ export const HISTORICAL_RATES_2026: Record<string, Record<string, MonthlyRate>> 
       "subsidyAvg": 65.62
     },
     "Des": {
-      "spotAvg": 263.41,
-      "subsidyAvg": 150.44
+      "spotAvg": 260.23,
+      "subsidyAvg": 147.58
     },
     "Mai": {
       "spotAvg": 133.12,
@@ -332,8 +332,8 @@ export const HISTORICAL_RATES_2026: Record<string, Record<string, MonthlyRate>> 
       "subsidyAvg": 76.27
     },
     "Des": {
-      "spotAvg": 268.09,
-      "subsidyAvg": 154.66
+      "spotAvg": 264.12,
+      "subsidyAvg": 151.08
     },
     "Mai": {
       "spotAvg": 135.56,
@@ -382,8 +382,8 @@ export const HISTORICAL_RATES_2026: Record<string, Record<string, MonthlyRate>> 
       "subsidyAvg": 32.08
     },
     "Des": {
-      "spotAvg": 196.87,
-      "subsidyAvg": 90.56
+      "spotAvg": 195.47,
+      "subsidyAvg": 89.29
     },
     "Mai": {
       "spotAvg": 98.7,
@@ -432,8 +432,8 @@ export const HISTORICAL_RATES_2026: Record<string, Record<string, MonthlyRate>> 
       "subsidyAvg": 2.0
     },
     "Des": {
-      "spotAvg": 38.1,
-      "subsidyAvg": 3.54
+      "spotAvg": 37.91,
+      "subsidyAvg": 3.39
     },
     "Mai": {
       "spotAvg": 38.99,
@@ -482,8 +482,8 @@ export const HISTORICAL_RATES_2026: Record<string, Record<string, MonthlyRate>> 
       "subsidyAvg": 57.09
     },
     "Des": {
-      "spotAvg": 264.18,
-      "subsidyAvg": 151.14
+      "spotAvg": 261.0,
+      "subsidyAvg": 148.28
     },
     "Mai": {
       "spotAvg": 137.39,
@@ -1043,8 +1043,8 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
         "subsidyAvg": 65.62
       },
       "Des": {
-        "spotAvg": 263.41,
-        "subsidyAvg": 150.44
+        "spotAvg": 260.23,
+        "subsidyAvg": 147.58
       },
       "Mai": {
         "spotAvg": 133.12,
@@ -1093,8 +1093,8 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
         "subsidyAvg": 76.27
       },
       "Des": {
-        "spotAvg": 268.09,
-        "subsidyAvg": 154.66
+        "spotAvg": 264.12,
+        "subsidyAvg": 151.08
       },
       "Mai": {
         "spotAvg": 135.56,
@@ -1143,8 +1143,8 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
         "subsidyAvg": 32.08
       },
       "Des": {
-        "spotAvg": 196.87,
-        "subsidyAvg": 90.56
+        "spotAvg": 195.47,
+        "subsidyAvg": 89.29
       },
       "Mai": {
         "spotAvg": 98.7,
@@ -1193,8 +1193,8 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
         "subsidyAvg": 2.0
       },
       "Des": {
-        "spotAvg": 38.1,
-        "subsidyAvg": 3.54
+        "spotAvg": 37.91,
+        "subsidyAvg": 3.39
       },
       "Mai": {
         "spotAvg": 38.99,
@@ -1243,8 +1243,8 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
         "subsidyAvg": 57.09
       },
       "Des": {
-        "spotAvg": 264.18,
-        "subsidyAvg": 151.14
+        "spotAvg": 261.0,
+        "subsidyAvg": 148.28
       },
       "Mai": {
         "spotAvg": 137.39,
@@ -1526,4 +1526,4 @@ export const HISTORICAL_RATES_BY_YEAR: Record<number, Record<string, Record<stri
   }
 };
 
-export const LATEST_TIMESTAMP = "2026-12-24T00:00:00+01:00";
+export const LATEST_TIMESTAMP = "2026-12-25T00:00:00+01:00";
